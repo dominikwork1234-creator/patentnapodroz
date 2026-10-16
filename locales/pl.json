@@ -110,31 +110,190 @@
     "cta_all": "Zobacz wszystkie oferty",
     "trips": [
       {
-        "id": "podlasie-2026",
-        "name": "Sekrety Podlasia",
-        "subtitle": "7 dni natury, historii i wyjątkowych miejsc",
-        "start_date": "2026-09-06",
-        "end_date": "2026-09-12",
-        "duration": "7 dni",
+        "id": "lodz-2026",
+        "name": "Łódź z klasą",
+        "subtitle": "Filmowe historie, pałacowe wnętrza, świąteczny klimat",
+        "start_date": "2026-12-10",
+        "end_date": "2026-12-11",
+        "duration": "2 dni",
         "target": "Seniorzy",
-        "price": "2550 zł / os.",
-        "short_desc": "Podlasie na spokojnie – idealny wyjazd dla seniorów z komfortowym transportem, zakwaterowaniem, wyżywieniem HB i opieką przewodnika.",
-        "image": "/assets/img/podlasie.jpg",
-        "slug": "sekrety-podlasia",
-        "transport": "Komfortowy autokar",
-        "accommodation": "Sprawdzone obiekty noclegowe",
-        "meals": "Wyżywienie HB (śniadania i obiadokolacje)",
-        "guide": "Opieka przewodnika przez cały wyjazd",
+        "price": "480 zł / os.",
+        "short_desc": "Dwudniowy wyjazd do Łodzi: Muzeum Kinematografii, Pałac Herbsta, Księży Młyn, ulica Piotrkowska i Jarmark Bożonarodzeniowy w Manufakturze – z noclegiem ze śniadaniem i opieką pilota.",
+        "image": "/assets/img/lodz-z-klasa.jpg",
+        "slug": "lodz-z-klasa",
+        "transport": "Komfortowy autokar z Bydgoszczy (zbiórka 8:00, parking Biblioteki UKW)",
+        "accommodation": "1 nocleg ze śniadaniem w pokojach 2-osobowych",
+        "meals": "Śniadanie oraz obiad pierwszego dnia",
+        "guide": "Opieka pilota i przewodnik po Łodzi",
         "included": [
-          "Transport autokarowy na całej trasie",
-          "6 noclegów",
-          "Wyżywienie HB",
-          "Opieka pilota-przewodnika",
-          "Ubezpieczenie",
-          "Podatek VAT"
+          "Transport komfortowym autokarem",
+          "Nocleg ze śniadaniem w pokojach 2-osobowych",
+          "Obiad w pierwszym dniu zwiedzania",
+          "Bilety wstępu do muzeów z przewodnikiem",
+          "Przewodnik po Łodzi",
+          "Opieka pilota",
+          "Ubezpieczenie NNW",
+          "Podatek turystyczny"
         ],
-        "program_note": "Szczegółowy program dnia po dniu wyślemy po zapytaniu – zostaw kontakt przez formularz lub zadzwoń.",
-        "long_desc": "Podlasie to kierunek, który zaskakuje: dzika przyroda, wielokulturowa historia i kuchnia, o której się nie zapomina. Przez 7 dni odkrywamy region w spokojnym tempie dopasowanym do grupy seniorów – z komfortowym transportem, sprawdzonymi noclegami, wyżywieniem HB i przewodnikiem obecnym przez cały wyjazd."
+        "extras": {
+          "title": "Dodatkowo płatne",
+          "items": [
+            "Opcjonalnie: teatr „Dziadek do orzechów i opowieść wigilijna” (11.12, ok. 11:00–13:15) – 88 zł"
+          ]
+        },
+        "program": [
+          {
+            "title": "Dzień 1 – 10.12.2026",
+            "items": [
+              "8:00 – zbiórka na parkingu Biblioteki UKW, przejazd do Łodzi",
+              "11:00–13:00 – spotkanie z przewodnikiem, przejazd przez ciekawe miejsca Łodzi",
+              "13:00–14:00 – Muzeum Kinematografii",
+              "14:00–16:00 – obiad i krótki spacer po Księżym Młynie",
+              "16:00–17:30 – zwiedzanie Pałacu Herbsta",
+              "Przejazd do hotelu, czas na odpoczynek lub wieczorny spacer ulicą Piotrkowską",
+              "Integracja w podgrupach, kolacja we własnym zakresie"
+            ]
+          },
+          {
+            "title": "Dzień 2 – 11.12.2026",
+            "items": [
+              "8:00–9:00 – śniadanie, wykwaterowanie",
+              "10:00–11:00 – spacer ulicą Piotrkowską (tzw. trasą W-Z)",
+              "11:00–15:00 – Manufaktura i Jarmark Bożonarodzeniowy",
+              "11:00–13:15 – opcja: teatr „Dziadek do orzechów i opowieść wigilijna” (dodatkowo płatne, 88 zł)",
+              "15:00 – zbiórka i powrót do Bydgoszczy (ok. 18:00)"
+            ]
+          }
+        ],
+        "long_desc": "Dwa dni w Łodzi w świątecznym klimacie: Muzeum Kinematografii, Pałac Herbsta, Księży Młyn, ulica Piotrkowska oraz Manufaktura z Jarmarkiem Bożonarodzeniowym. Komfortowy autokar z Bydgoszczy, nocleg ze śniadaniem, przewodnik po Łodzi i opieka pilota."
+      },
+      {
+        "id": "austria-ferie-2027",
+        "name": "Ferie zimowe w Austrii",
+        "subtitle": "Villach–Gerlitzen · narty i snowboard",
+        "start_date": "2027-02-12",
+        "end_date": "2027-02-20",
+        "duration": "9 dni",
+        "target": "Młodzież i dorośli",
+        "price": "2850 zł + skipass",
+        "short_desc": "Ferie dla narciarzy i snowboardzistów: 7 noclegów w hotelu przy stoku Gerlitzen, wyżywienie 3 razy dziennie, opieka nauczycielska oraz do 6 godzin zajęć na stoku w grupach 10-osobowych.",
+        "image": "/assets/img/austria-ferie.jpg",
+        "slug": "ferie-zimowe-austria",
+        "transport": "Komfortowy autokar",
+        "accommodation": "Hotel „Alpenrose” (1520 m n.p.m.), 7 noclegów, bezpośrednio przy stoku",
+        "meals": "Śniadanie i obiadokolacja (szwedzki stół) oraz zupa na lunch",
+        "guide": "Opieka nauczycielska i konsultacje instruktorskie",
+        "included": [
+          "7 noclegów w hotelu bezpośrednio przy stoku",
+          "Wyżywienie 3 razy dziennie: śniadanie i obiadokolacja (szwedzki stół) oraz zupa na lunch",
+          "Opieka nauczycielska",
+          "Ubezpieczenie NNW (narciarskie) uczestników",
+          "Transport komfortowym autokarem",
+          "Konsultacje instruktorskie",
+          "Do 6 godzin zajęć na stoku z przerwą na lunch w grupach 10-osobowych"
+        ],
+        "extras": {
+          "title": "Dodatkowo płatne",
+          "items": [
+            "Sprzęt narciarski / snowboardowy – we własnym zakresie",
+            "Kask – obowiązkowy",
+            "6-dniowy skipass: młodzież 170–200 €, dorośli 320 €"
+          ]
+        },
+        "program_note": "Szczegółowy harmonogram wyjazdu wyślemy po zapytaniu – zostaw kontakt przez formularz lub zadzwoń.",
+        "long_desc": "Ferie zimowe dla osób jeżdżących na nartach i snowboardzie: 7 noclegów w hotelu „Alpenrose” bezpośrednio przy stoku Gerlitzen w Karyntii (1520 m n.p.m.), wyżywienie 3 razy dziennie, opieka nauczycielska i konsultacje instruktorskie. Pokoje 3-, 4- i 5-osobowe z łazienką, TV-sat i Wi-Fi; do dyspozycji gości sala multimedialna i siłownia."
+      },
+      {
+        "id": "holandia-2027",
+        "name": "Holandia wiosną",
+        "subtitle": "Tulipany, kanały, wiatraki",
+        "start_date": "2027-04-25",
+        "end_date": "2027-05-01",
+        "duration": "7 dni",
+        "target": "Dorośli i seniorzy",
+        "price": "4450 zł + 100 €",
+        "short_desc": "Siedem dni w Holandii: Amsterdam, Keukenhof z dywanami tulipanów, Zaanse Schans, Haga i Scheveningen oraz Utrecht – 6 noclegów, śniadania i obiadokolacje, przewodnicy w Amsterdamie i Hadze.",
+        "image": "/assets/img/holandia-wiosna.jpg",
+        "slug": "holandia-wiosna",
+        "transport": "Komfortowy autokar z Bydgoszczy (zbiórka 7:00, Biblioteka UKW)",
+        "accommodation": "6 noclegów: 4 w hotelu ****, 2 na trasie w Niemczech",
+        "meals": "6 śniadań i 6 obiadokolacji",
+        "guide": "Opieka pilota, przewodnicy w Amsterdamie i Hadze",
+        "included": [
+          "6 noclegów: 4 w hotelu **** i 2 na trasie w Niemczech",
+          "6 śniadań i 6 obiadokolacji",
+          "Przejazd komfortowym autokarem",
+          "Opieka pilota",
+          "Przewodnicy w Amsterdamie i Hadze",
+          "Ubezpieczenie NNW, OC, kosztów leczenia",
+          "Składka TFG i TFP",
+          "Wstęp do wybranych atrakcji",
+          "Parkingi"
+        ],
+        "program": [
+          {
+            "title": "Dzień 1 – 25.04.2027",
+            "items": [
+              "7:00 – zbiórka przy Bibliotece UKW, przejazd do Poczdamu",
+              "18:00 – zakwaterowanie w B&amp;B Hotel Potsdam, obiadokolacja w pobliskiej restauracji"
+            ]
+          },
+          {
+            "title": "Dzień 2 – 26.04.2027",
+            "items": [
+              "7:30–8:30 – śniadanie, dla chętnych spacer po parku Sanssouci w Poczdamie",
+              "10:00 – przejazd do hotelu Buitenplaats de Bergse Bossen **** w Holandii",
+              "18:00 – zakwaterowanie i obiadokolacja"
+            ]
+          },
+          {
+            "title": "Dzień 3 – 27.04.2027 (Amsterdam)",
+            "items": [
+              "7:30–8:30 – śniadanie, wyjazd do Amsterdamu",
+              "10:00–11:00 – spacer z przewodnikiem po centrum: plac Dam, Pałac Królewski, okolice dworca Amsterdam Centraal, zabytkowe kamienice i miejskie kanały",
+              "11:00–12:00 – rejs statkiem po kanałach (18 €)",
+              "12:00–12:30 – degustacja serów i targ kwiatowy",
+              "13:00–14:00 – przerwa na kawę",
+              "15:00–16:00 – platforma widokowa na dachu A'DAM Toren; dla chętnych „Over The Edge”, najwyższa huśtawka w Europie (7,50 €)",
+              "Powrót do hotelu, 18:00 – obiadokolacja"
+            ]
+          },
+          {
+            "title": "Dzień 4 – 28.04.2027 (Keukenhof, Zaanse Schans)",
+            "items": [
+              "7:30–8:30 – śniadanie, wyjazd do Keukenhof",
+              "10:00–13:30 – zwiedzanie ogrodów z dywanami kwitnących tulipanów, czas na kawę i zdjęcia",
+              "14:30–16:00 – skansen w Zaanse Schans: wiatraki i kolorowe domki (wejścia do wybranych wiatraków płatne, 7,50 €)",
+              "18:00 – obiadokolacja w hotelu"
+            ]
+          },
+          {
+            "title": "Dzień 5 – 29.04.2027 (Haga, Scheveningen)",
+            "items": [
+              "7:30–8:30 – śniadanie, wyjazd do Hagi",
+              "10:00–14:30 – Haga, siedziba rządu, parlamentu i rodziny królewskiej: spacer z przewodnikiem po najważniejszych zabytkach, degustacja tradycyjnego śledzia w okolicy Binnenhof, postój przy Pałacu Pokoju (siedziba Międzynarodowego Trybunału Sprawiedliwości)",
+              "14:30–16:00 – czas wolny w nadmorskiej dzielnicy Scheveningen, spacer po promenadzie nad Morzem Północnym",
+              "18:00 – obiadokolacja w hotelu"
+            ]
+          },
+          {
+            "title": "Dzień 6 – 30.04.2027 (Utrecht, Magdeburg)",
+            "items": [
+              "7:30–8:30 – śniadanie, wykwaterowanie, przejazd do Utrechtu",
+              "9:30–10:30 – spacer po starym mieście w Utrechcie",
+              "Przejazd do Magdeburga, zakwaterowanie w B&amp;B Hotel, obiadokolacja w pobliskiej restauracji"
+            ]
+          },
+          {
+            "title": "Dzień 7 – 01.05.2027",
+            "items": [
+              "7:30–8:30 – śniadanie",
+              "9:30–10:30 – dla chętnych spacer po Magdeburgu, wykwaterowanie",
+              "Powrót do Bydgoszczy (ok. 20:00)"
+            ]
+          }
+        ],
+        "long_desc": "Siedem dni w Holandii wiosną: Amsterdam z przewodnikiem, ogrody Keukenhof z dywanami tulipanów, skansen w Zaanse Schans, Haga i Scheveningen oraz Utrecht. Komfortowy autokar z Bydgoszczy, 6 noclegów (4 w hotelu ****), śniadania i obiadokolacje, przewodnicy w Amsterdamie i Hadze."
       }
     ]
   },
@@ -143,6 +302,13 @@
     "subtitle": "Zobacz, gdzie byliśmy i co robimy dla naszych uczestników",
     "cta": "Zobacz wszystkie relacje",
     "trips": [
+      {
+        "name": "Sekrety Podlasia",
+        "target": "Seniorzy",
+        "description": "Siedmiodniowy wyjazd po Podlasiu (6–12.09.2026) w spokojnym tempie dla seniorów: komfortowy autokar, 6 noclegów, wyżywienie HB i opieka pilota-przewodnika.",
+        "image": "/assets/img/podlasie.jpg",
+        "slug": "sekrety-podlasia"
+      },
       {
         "name": "Austria, Słowenia i Czechy",
         "target": "Seniorzy",
@@ -413,7 +579,7 @@
         },
         {
           "h2": "Przykładowe kierunki",
-          "text": "Nasi seniorzy zwiedzali już Austrię, Słowenię i Czechy – z Lublaną, Wiedniem i rejsami po alpejskich jeziorach – a najbliższy wyjazd to „Sekrety Podlasia\": 7 dni natury, historii i lokalnych smaków. Organizujemy też krótsze wycieczki jednodniowe po Polsce, idealne na początek przygody z grupowym podróżowaniem."
+          "text": "Nasi seniorzy zwiedzali już Austrię, Słowenię i Czechy – z Lublaną, Wiedniem i rejsami po alpejskich jeziorach – oraz Podlasie. Na najbliższe miesiące planujemy dwudniową „Łódź z klasą” i siedmiodniową „Holandię wiosną” – aktualne terminy znajdziesz w sekcji Aktualne wyjazdy. Organizujemy też krótsze wycieczki jednodniowe po Polsce, idealne na początek przygody z grupowym podróżowaniem."
         },
         {
           "h2": "Bezpieczeństwo przede wszystkim",
@@ -434,7 +600,7 @@
         },
         {
           "q": "Czy mogę pojechać sam/sama, nie mając grupy?",
-          "a": "Tak – na wyjazdy otwarte (np. Sekrety Podlasia) zapisują się osoby indywidualne i pary. Grupa integruje się zwykle pierwszego dnia."
+          "a": "Tak – na wyjazdy otwarte (np. „Łódź z klasą” czy „Holandia wiosną”) zapisują się osoby indywidualne i pary. Grupa integruje się zwykle pierwszego dnia."
         },
         {
           "q": "Co obejmuje cena wyjazdu dla seniorów?",

@@ -110,17 +110,43 @@
     "cta_all": "View All Offers",
     "trips": [
       {
-        "id": "podlasie-2026",
-        "name": "Secrets of Podlasie",
-        "subtitle": "7 days of nature, history and unique places",
-        "start_date": "2026-09-06",
-        "end_date": "2026-09-12",
-        "duration": "7 days",
+        "id": "lodz-2026",
+        "name": "Łódź with Class",
+        "subtitle": "Film stories, palace interiors, Christmas atmosphere",
+        "start_date": "2026-12-10",
+        "end_date": "2026-12-11",
+        "duration": "2 days",
         "target": "Seniors",
-        "price": "2550 PLN / person",
-        "short_desc": "Podlasie at a comfortable pace – an ideal trip for seniors with quality transport, accommodation, HB meals and guide support.",
-        "image": "/assets/img/podlasie.jpg",
-        "slug": "secrets-of-podlasie"
+        "price": "480 PLN / person",
+        "short_desc": "A two-day trip to Łódź: the Cinematography Museum, Herbst Palace, Księży Młyn, Piotrkowska Street and the Christmas Market at Manufaktura – with a hotel night with breakfast and a tour escort.",
+        "image": "/assets/img/lodz-z-klasa.jpg",
+        "slug": "lodz-with-class"
+      },
+      {
+        "id": "austria-ferie-2027",
+        "name": "Winter Holidays in Austria",
+        "subtitle": "Villach–Gerlitzen · skiing and snowboarding",
+        "start_date": "2027-02-12",
+        "end_date": "2027-02-20",
+        "duration": "9 days",
+        "target": "Youth and adults",
+        "price": "2850 PLN + ski pass",
+        "short_desc": "A winter break for skiers and snowboarders: 7 nights in a hotel right at the Gerlitzen slope, three meals a day, teacher supervision and up to 6 hours of on-slope sessions in groups of 10.",
+        "image": "/assets/img/austria-ferie.jpg",
+        "slug": "winter-holidays-austria"
+      },
+      {
+        "id": "holandia-2027",
+        "name": "Holland in Spring",
+        "subtitle": "Tulips, canals, windmills",
+        "start_date": "2027-04-25",
+        "end_date": "2027-05-01",
+        "duration": "7 days",
+        "target": "Adults and seniors",
+        "price": "4450 PLN + €100",
+        "short_desc": "Seven days in the Netherlands: Amsterdam, Keukenhof with its carpets of tulips, Zaanse Schans, The Hague and Scheveningen, and Utrecht – 6 nights, breakfasts and dinners, guides in Amsterdam and The Hague.",
+        "image": "/assets/img/holandia-wiosna.jpg",
+        "slug": "holland-in-spring"
       }
     ]
   },
@@ -129,6 +155,13 @@
     "subtitle": "See where we've been and what we do for our participants",
     "cta": "View All Stories",
     "trips": [
+      {
+        "name": "Secrets of Podlasie",
+        "target": "Seniors",
+        "description": "A seven-day trip around Podlasie (6–12 September 2026) at a relaxed pace for seniors: comfortable coach, 6 nights, half-board meals and a tour guide throughout.",
+        "image": "/assets/img/podlasie.jpg",
+        "slug": "secrets-of-podlasie"
+      },
       {
         "name": "Austria, Slovenia and Czech Republic",
         "target": "Seniors",

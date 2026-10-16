@@ -308,3 +308,6 @@ section{padding:88px 0}
 .newsletter-gdpr a{color:#fff;text-decoration:underline}
 .newsletter .form-message{margin-top:10px}
 @media(max-width:560px){.newsletter-row{flex-direction:column}}
+
+.offer-more{display:inline-block;margin:0 0 14px;font-weight:600;font-size:.92rem;color:var(--primary,#16385C);text-decoration:none}
+.offer-more:hover{text-decoration:underline}

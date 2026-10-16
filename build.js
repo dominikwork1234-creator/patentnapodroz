@@ -54,6 +54,7 @@ function render(template, data, lang) {
         <h3>${t.name}</h3>
         <p class="offer-sub">${t.subtitle}</p>
         <p class="offer-desc">${t.short_desc}</p>
+        ${lang === 'pl' && t.slug ? `<a href="/wyjazdy/${t.slug}/" class="offer-more">Zobacz program i szczegóły →</a>` : ''}
         <div class="offer-foot">
           <div class="offer-price"><small>${lang === 'pl' ? 'cena od' : 'from'}</small><strong>${t.price}</strong></div>
           <a href="${langPrefix}#kontakt" class="btn btn-accent">${data.hero.cta_secondary}</a>
@@ -382,12 +383,16 @@ for (const t of (plData.current_offers?.trips||[])) {
     "image": `${BASE}${t.image}`,
     "touristType": t.target,
     "provider": { "@type":"TravelAgency","name":"Patent na Podróż","url":`${BASE}/` },
-    "offers": { "@type":"Offer","price": (t.price.match(/\d+/)||[''])[0], "priceCurrency":"PLN",
+    "offers": { "@type":"Offer","price": (t.price.replace(/\s/g,'').match(/\d+/)||[''])[0], "priceCurrency":"PLN",
       "availability":"https://schema.org/InStock","url": url },
     "startDate": t.start_date, "endDate": t.end_date
   };
   const included = (t.included||[]).map(i=>`<li>${i}</li>`).join('');
   const td = plData.trip_detail;
+  const extrasHtml = t.extras ? `<h2>${t.extras.title}</h2><ul>${t.extras.items.map(i=>`<li>${i}</li>`).join('')}</ul>` : '';
+  const programHtml = (t.program && t.program.length)
+    ? t.program.map(d=>`<h3>${d.title}</h3><ul>${d.items.map(i=>`<li>${i}</li>`).join('')}</ul>`).join('')
+    : `<p>${t.program_note||''}</p>`;
   const body = `
 <main class="legal-page"><div class="container">
   <nav class="legal-back"><a href="/">Strona główna</a> › <a href="/#oferta">Aktualne wyjazdy</a> › ${t.name}</nav>
@@ -407,8 +412,9 @@ for (const t of (plData.current_offers?.trips||[])) {
     </ul>
     <h2>${td.included_title}</h2>
     <ul>${included}</ul>
+    ${extrasHtml}
     <h2>${td.program_title}</h2>
-    <p>${t.program_note||''}</p>
+    ${programHtml}
   </div>
   ${ctaHtml()}
 </div></main>`;
@@ -448,6 +454,6 @@ fs.writeFileSync(path.join(DIST, '_headers'), `/assets/*
   X-Content-Type-Options: nosniff
   Referrer-Policy: strict-origin-when-cross-origin
 `);
-fs.writeFileSync(path.join(DIST, '_redirects'), `/index.html / 301\n`);
+fs.writeFileSync(path.join(DIST, '_redirects'), `/index.html / 301\n/wyjazdy/sekrety-podlasia/ /wyjazdy-kilkudniowe/ 301\n`);
 console.log('  ✓ favicon.ico + _headers + _redirects (Cloudflare)');
 console.log('✅ Build complete');
