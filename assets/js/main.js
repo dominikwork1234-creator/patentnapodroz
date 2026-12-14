@@ -12,6 +12,17 @@ if (burger && nav) {
   }));
 }
 
+// GA4 lead events. gtag istnieje dopiero po zgodzie cookies, wiec bez zgody nic nie jest wysylane.
+function track(name, params) {
+  try { if (typeof window.gtag === 'function') window.gtag('event', name, Object.assign({ page_path: location.pathname }, params || {})); } catch (e) {}
+}
+document.addEventListener('click', function (e) {
+  var a = e.target.closest && e.target.closest('a[href^="tel:"], a[href^="mailto:"]');
+  if (!a) return;
+  var isTel = a.getAttribute('href').indexOf('tel:') === 0;
+  track(isTel ? 'click_phone' : 'click_email', { link_url: a.getAttribute('href') });
+});
+
 const form = document.getElementById('contact-form');
 const msg = document.getElementById('form-message');
 if (form) {
@@ -34,7 +45,7 @@ if (form) {
       const j = await r.json();
       msg.textContent = j.success ? form.dataset.successMessage : form.dataset.errorMessage;
       msg.className = 'form-message ' + (j.success ? 'success' : 'error');
-      if (j.success) form.reset();
+      if (j.success) { track('generate_lead', { form_name: 'contact', audience: data.target || '' }); form.reset(); }
     } catch {
       msg.textContent = form.dataset.errorMessage;
       msg.className = 'form-message error';
@@ -108,7 +119,7 @@ document.querySelectorAll('.newsletter-form').forEach(function (nf) {
       var j = await r.json();
       m.textContent = j.success ? nf.dataset.successMessage : nf.dataset.errorMessage;
       m.className = 'form-message ' + (j.success ? 'success' : 'error');
-      if (j.success) nf.reset();
+      if (j.success) { track('sign_up', { method: 'newsletter' }); nf.reset(); }
     } catch (err) {
       m.textContent = nf.dataset.errorMessage;
       m.className = 'form-message error';

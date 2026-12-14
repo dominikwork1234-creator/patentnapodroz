@@ -17,6 +17,24 @@ function flatten(obj, prefix = '') {
   }, {});
 }
 
+// Auto-archive: wyjazdy z end_date < dzis nie trafiaja do "Aktualnych wyjazdow" ani do /wyjazdy/<slug>/.
+// Ich stare adresy dostaja 301 (archive_redirect w JSON albo domyslnie /). Data liczona w strefie Europe/Warsaw.
+const TODAY = new Intl.DateTimeFormat('sv-SE', { timeZone: 'Europe/Warsaw' }).format(new Date());
+const ARCHIVED = new Map();
+function pruneExpiredTrips(data, lang) {
+  const trips = data.current_offers?.trips;
+  if (!Array.isArray(trips)) return data;
+  data.current_offers.trips = trips.filter(t => {
+    const expired = t.end_date && t.end_date < TODAY;
+    if (expired) {
+      if (lang === DEFAULT_LANG) ARCHIVED.set(t.slug, t.archive_redirect || '/');
+      console.warn(`  ! [${lang}] wyjazd "${t.name}" (${t.end_date}) minal - pominiety w aktualnych, dodaj go do past_trips_section`);
+    }
+    return !expired;
+  });
+  return data;
+}
+
 function render(template, data, lang) {
   let out = template;
   const isDefault = lang === DEFAULT_LANG;
@@ -169,7 +187,7 @@ const LEGAL_PAGES = [
 ];
 
 for (const lang of LANGUAGES) {
-  const data = JSON.parse(fs.readFileSync(`locales/${lang}.json`, 'utf-8'));
+  const data = pruneExpiredTrips(JSON.parse(fs.readFileSync(`locales/${lang}.json`, 'utf-8')), lang);
   const outDir = lang === DEFAULT_LANG ? DIST : path.join(DIST, lang);
   fs.mkdirSync(outDir, { recursive: true });
   fs.writeFileSync(path.join(outDir, 'index.html'), render(template, data, lang));
@@ -213,7 +231,7 @@ console.log('  ✓ token check passed (' + filesToCheck.length + ' files)');
 // ===================== SUBPAGES (PL-only SEO pages) =====================
 const BASE = 'https://patentnapodroz.pl';
 const subTemplate = fs.readFileSync('src/subpage.html', 'utf-8');
-const plData = JSON.parse(fs.readFileSync('locales/pl.json', 'utf-8'));
+const plData = pruneExpiredTrips(JSON.parse(fs.readFileSync('locales/pl.json', 'utf-8')), 'pl');
 const extraSitemapUrls = [];
 
 function esc(s){ return String(s).replace(/&/g,'&amp;').replace(/</g,'&lt;'); }
@@ -454,6 +472,7 @@ fs.writeFileSync(path.join(DIST, '_headers'), `/assets/*
   X-Content-Type-Options: nosniff
   Referrer-Policy: strict-origin-when-cross-origin
 `);
-fs.writeFileSync(path.join(DIST, '_redirects'), `/index.html / 301\n/wyjazdy/sekrety-podlasia/ /wyjazdy-kilkudniowe/ 301\n`);
+const archivedRules = [...ARCHIVED].map(([slug, to]) => `/wyjazdy/${slug}/ ${to} 301`).join('\n');
+fs.writeFileSync(path.join(DIST, '_redirects'), `/index.html / 301\n/wyjazdy/sekrety-podlasia/ /wyjazdy-kilkudniowe/ 301\n${archivedRules ? archivedRules + '\n' : ''}`);
 console.log('  ✓ favicon.ico + _headers + _redirects (Cloudflare)');
 console.log('✅ Build complete');
