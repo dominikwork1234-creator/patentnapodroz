@@ -27,7 +27,7 @@ Professional travel agency website for Patent na Podróż / Clever Training Sp. 
 │   └── img/             # Images
 ├── build.js             # Static site generator
 ├── package.json         # Dependencies
-└── vercel.json          # Vercel config
+└── wrangler.jsonc       # Cloudflare Workers (static assets) config
 ```
 
 ## Development
@@ -137,3 +137,12 @@ Wait 10-60 minutes for DNS propagation.
 ---
 
 Built: July 2026
+
+
+## Hosting
+
+Cloudflare Workers (static assets), deploy automatycznie po push na `main` (Workers Builds). `vercel.json` usunięty (pozostałość po Vercelu, nieużywana).
+
+## Archiwum wyjazdów
+
+`build.js` pomija w „Aktualnych wyjazdach” wyjazdy z `end_date` wcześniejszym niż dziś (strefa Europe/Warsaw) i dodaje 301 z `/wyjazdy/<slug>/` na `archive_redirect` (domyślnie `/`). Log builda przypomina, żeby dodać wyjazd do `past_trips_section`.
