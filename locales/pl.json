@@ -893,7 +893,7 @@
       "author_role": "organizatorka wyjazdu",
       "author_initials": "SK",
       "lead": "W czwartek 10 grudnia o 8:00 ruszyliśmy autokarem spod Biblioteki UKW w Bydgoszczy. Następnego dnia wieczorem wróciliśmy z Łodzi z głowami pełnymi opowieści o fabrykantach, o polskim filmie i o jednej bardzo długiej ulicy. Poniżej opisuję po kolei, co zobaczyliśmy.",
-      "lead_ask": "Ile osób pojechało? Jaka była pogoda? Czy wszystko odbyło się zgodnie z programem?",
+      "lead_ask": "Ile osób pojechało? Czy wszystko odbyło się zgodnie z programem?",
       "hero_photo": "",
       "hero_photo_hint": "Zdjęcie grupowe z wyjazdu, np. cała grupa przed Pałacem Herbsta albo na Piotrkowskiej",
       "brief_title": "Wyjazd w skrócie",
@@ -901,7 +901,7 @@
         "<strong>Termin:</strong> 10–11 grudnia 2026, dwa dni, jeden nocleg ze śniadaniem.",
         "<strong>Skąd:</strong> Bydgoszcz, parking Biblioteki UKW. Przejazd autokarem.",
         "<strong>Co zobaczyliśmy:</strong> Muzeum Kinematografii, Księży Młyn, Pałac Herbsta, ulicę Piotrkowską, Manufakturę z Jarmarkiem Bożonarodzeniowym.",
-        "<strong>Dla chętnych:</strong> balet „Dziadek do orzechów i opowieść wigilijna”.",
+        "<strong>Kultura:</strong> balet „Dziadek do orzechów i opowieść wigilijna”.",
         "<strong>Opieka:</strong> pilot przez cały wyjazd i przewodnik po Łodzi."
       ],
       "days": [
@@ -972,20 +972,20 @@
             {
               "time": "Wieczór",
               "title": "Hotel i czas dla siebie",
-              "text": "Po zakwaterowaniu każdy wybrał swoje tempo. Jedni odpoczywali, inni poszli na wieczorny spacer po Piotrkowskiej.",
+              "text": "Po zakwaterowaniu każdy wybrał swoje tempo. Jedni odpoczywali, inni poszli na wieczorny spacer po Piotrkowskiej. Rozświetlona tysiącami światełek zachwyciła nas szczególnie.",
               "ask": "Jak nazywał się hotel? Czy można to podać? Jak minął wieczór?"
             }
           ]
         },
         {
           "label": "Dzień 2 · piątek",
-          "title": "Piotrkowska, jarmark i teatr",
+          "title": "Piotrkowska, balet i jarmark",
           "stops": [
             {
-              "time": "10:00–11:00",
+              "time": "Rano · dla chętnych",
               "title": "Spacer po ulicy Piotrkowskiej",
-              "text": "Po śniadaniu i wykwaterowaniu poszliśmy na Piotrkowską. Ulica ma ponad cztery kilometry, więc przeszliśmy tylko jej część. Kamienice, podwórka, pomniki na ławeczkach, a do tego świąteczne iluminacje.",
-              "ask": "Który odcinek Piotrkowskiej przeszliście? Co oznaczała „trasa W-Z” w programie?",
+              "text": "Drugi dzień zaczęliśmy od krótkiego spaceru po Piotrkowskiej dla chętnych. Było mroźno, ale ulica miała swój urok. Ma ponad cztery kilometry, więc przeszliśmy tylko jej część.",
+              "ask": "O której był spacer i który odcinek Piotrkowskiej przeszliście? Co oznaczała „trasa W-Z” w programie?",
               "photo": "",
               "photo_hint": "Piotrkowska w grudniu",
               "video": {
@@ -997,23 +997,10 @@
               }
             },
             {
-              "time": "11:00–15:00",
-              "title": "Manufaktura i Jarmark Bożonarodzeniowy",
-              "text": "Manufaktura to dawna fabryka Izraela Poznańskiego. W grudniu na rynku stoi jarmark. Mieliśmy cztery godziny: na grzane napoje, prezenty i spokojną kawę w cieple.",
-              "ask": "Co grupa kupowała? Co smakowało?",
-              "video": {
-                "id": "0nZWS3tdaFU",
-                "title": "ALE ZAKRĘCONY JARMARK! Manufaktura Łódź – trzeba spojrzeć w górę!",
-                "author": "kanał „OdpoczywaMy”",
-                "length": "38:37",
-                "why": "Film pokazuje jarmark z grudnia 2026, ten sam, który odwiedziliśmy."
-              }
-            },
-            {
-              "time": "11:00–13:15 · dla chętnych",
+              "time": "Przedpołudnie",
               "title": "Balet „Dziadek do orzechów i opowieść wigilijna”",
-              "text": "Część grupy wybrała teatr zamiast jarmarku.",
-              "ask": "Który to był teatr? Czy spektakl się odbył? Ile osób poszło i jak im się podobało? Film poniżej zostaje tylko, jeśli to był Teatr Wielki.",
+              "text": "Prawdziwą ucztą dla duszy był spektakl baletowy „Dziadek do orzechów i opowieść wigilijna”. Było pięknie, magicznie i niezwykle wzruszająco. Taniec, muzyka i świąteczna atmosfera poruszyły nasze serca.",
+              "ask": "Który to był teatr i o której zaczął się spektakl? Czy poszła cała grupa, czy tylko chętni? Film poniżej zostaje tylko, jeśli to był Teatr Wielki.",
               "video": {
                 "id": "iUVfHR6D30I",
                 "title": "„Dziadek do orzechów. Opowieść wigilijna” – Piotr Czajkowski / Youri Vámos",
@@ -1024,10 +1011,23 @@
               }
             },
             {
-              "time": "15:00",
+              "time": "Po spektaklu",
+              "title": "Jarmark Bożonarodzeniowy w Manufakturze",
+              "text": "Manufaktura to dawna fabryka Izraela Poznańskiego. W grudniu na jej rynku stoi jarmark bożonarodzeniowy. Odwiedziliśmy go po spektaklu, żeby jeszcze nacieszyć się świątecznym klimatem.",
+              "ask": "Ile czasu mieliście na jarmarku? Co grupa kupowała? Co smakowało?",
+              "video": {
+                "id": "0nZWS3tdaFU",
+                "title": "ALE ZAKRĘCONY JARMARK! Manufaktura Łódź – trzeba spojrzeć w górę!",
+                "author": "kanał „OdpoczywaMy”",
+                "length": "38:37",
+                "why": "Film pokazuje jarmark z grudnia 2026, ten sam, który odwiedziliśmy."
+              }
+            },
+            {
+              "time": "Popołudnie",
               "title": "Powrót do Bydgoszczy",
-              "text": "O 15:00 zbiórka przy autokarze, a około 18:00 byliśmy z powrotem w Bydgoszczy.",
-              "ask": "O której faktycznie wróciliście?"
+              "text": "Pełni pięknych wrażeń i dobrych wspomnień szczęśliwie wróciliśmy do domów.",
+              "ask": "O której wyjechaliście z Łodzi i o której byliście w Bydgoszczy? W programie było 15:00 i około 18:00."
             }
           ]
         }
@@ -1035,7 +1035,7 @@
       "summary_title": "Moje podsumowanie",
       "summary": [
         {
-          "text": "<strong>Dwa dni wystarczą.</strong> Łódź dobrze zwiedza się bez pośpiechu: jeden dzień na fabrykantów i muzea, drugi na Piotrkowską i jarmark."
+          "text": "<strong>Dwa dni wystarczą.</strong> Łódź dobrze zwiedza się bez pośpiechu: jeden dzień na fabrykantów i muzea, drugi na Piotrkowską, balet i jarmark."
         },
         {
           "text": "<strong>Grudzień to dobry termin.</strong> Muzea są w cieple, a jarmark i iluminacje dodają miastu uroku.",
@@ -1066,11 +1066,11 @@
       "faq": [
         {
           "q": "Ile trwa wycieczka do Łodzi z Bydgoszczy?",
-          "a": "Nasz wyjazd trwał dwa dni z jednym noclegiem. Wyjazd o 8:00 pierwszego dnia, powrót około 18:00 drugiego dnia."
+          "a": "Nasz wyjazd trwał dwa dni z jednym noclegiem. Wyjazd o 8:00 pierwszego dnia, powrót drugiego dnia po południu."
         },
         {
           "q": "Co warto zobaczyć w Łodzi w dwa dni?",
-          "a": "My zobaczyliśmy Muzeum Kinematografii, Księży Młyn, Pałac Herbsta, ulicę Piotrkowską i Manufakturę. W grudniu dochodzi Jarmark Bożonarodzeniowy."
+          "a": "My zobaczyliśmy Muzeum Kinematografii, Księży Młyn, Pałac Herbsta, ulicę Piotrkowską i Manufakturę. W grudniu dochodzi Jarmark Bożonarodzeniowy, a my byliśmy też na balecie „Dziadek do orzechów i opowieść wigilijna”."
         },
         {
           "q": "Czy na taki wyjazd można zapisać się samemu?",
