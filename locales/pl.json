@@ -892,8 +892,8 @@
       "author": "Sylwia Kaniewska",
       "author_role": "organizatorka wyjazdu",
       "author_initials": "SK",
-      "lead": "W czwartek 10 grudnia o 8:00 ruszyliśmy autokarem spod Biblioteki UKW w Bydgoszczy. Następnego dnia wieczorem wróciliśmy z Łodzi z głowami pełnymi opowieści o fabrykantach, o polskim filmie i o jednej bardzo długiej ulicy. Poniżej opisuję po kolei, co zobaczyliśmy.",
-      "lead_ask": "Ile osób pojechało? Czy wszystko odbyło się zgodnie z programem?",
+      "lead": "Za nami dwa dni pełne historii, sztuki i świątecznego klimatu. W czwartek 10 grudnia ruszyliśmy autokarem spod Biblioteki UKW w Bydgoszczy, a następnego dnia wróciliśmy z Łodzi z głowami pełnymi opowieści o fabrykantach, o polskim filmie i o jednej bardzo długiej ulicy. Poniżej opisuję po kolei, co zobaczyliśmy.",
+      "lead_ask": "Ile osób pojechało? Czy to był wyjazd słuchaczy KUTW i czy można to napisać? Czy wszystko odbyło się zgodnie z programem?",
       "hero_photo": "",
       "hero_photo_hint": "Zdjęcie grupowe z wyjazdu, np. cała grupa przed Pałacem Herbsta albo na Piotrkowskiej",
       "brief_title": "Wyjazd w skrócie",
@@ -912,13 +912,13 @@
             {
               "time": "8:00",
               "title": "Wyjazd z Bydgoszczy",
-              "text": "Zbiórka na parkingu Biblioteki UKW, bagaże do luku i w drogę. Do Łodzi dojechaliśmy przed jedenastą.",
-              "ask": "Czy był postój po drodze? Gdzie?"
+              "text": "Zbiórka o 8:00 na parkingu Biblioteki UKW, bagaże do luku i w drogę.",
+              "ask": "O której dojechaliście do Łodzi? Czy był postój po drodze? Gdzie?"
             },
             {
               "time": "11:00–13:00",
               "title": "Łódź zza szyby autokaru, z przewodnikiem",
-              "text": "Zaczęliśmy spokojnie. Przewodnik wsiadł do naszego autokaru i przez dwie godziny pokazywał nam miasto bez wysiadania na mróz: dawne fabryki, pałace i kamienice, które zbudowały „ziemię obiecaną”.",
+              "text": "Zaczęliśmy spokojnie. Przewodnik wsiadł do naszego autokaru i pokazywał nam miasto zza szyby: dawne fabryki, pałace i kamienice, które zbudowały „ziemię obiecaną”.",
               "ask": "Jak miał na imię przewodnik? Czy można to podać? Co grupa zapamiętała z trasy?",
               "video": {
                 "id": "X2PCfFr7Yjs",
@@ -931,8 +931,8 @@
             {
               "time": "13:00–14:00",
               "title": "Muzeum Kinematografii",
-              "text": "Muzeum mieści się w dawnym pałacu Karola Scheiblera, największego łódzkiego fabrykanta. Zwiedzaliśmy z przewodnikiem muzealnym. Dla wielu z nas to był powrót do filmów i bajek, na których wychowaliśmy siebie i swoje dzieci.",
-              "ask": "Co najbardziej się podobało w muzeum?",
+              "text": "Muzeum mieści się w dawnym pałacu Karola Scheiblera, największego łódzkiego fabrykanta. Dla wielu z nas to był powrót do filmów i bajek, na których wychowaliśmy siebie i swoje dzieci.",
+              "ask": "Czy zwiedzaliście z przewodnikiem muzealnym? Co najbardziej się podobało?",
               "video": {
                 "id": "-rfNQIOv234",
                 "title": "Pałac pełen bajek",
@@ -1042,18 +1042,21 @@
           "ask": "Zgadzasz się?"
         },
         {
+          "text": "<strong>Dziękuję Wam.</strong> Za wspólnie spędzony czas, uśmiechy, rozmowy i cudowną atmosferę. Dzięki Wam każda nasza wycieczka jest wyjątkowa."
+        },
+        {
           "text": "<strong>Co poprawimy następnym razem.</strong>",
           "ask": "Jedna szczera rzecz, np. więcej czasu w muzeum.",
           "draft_only": true
         }
       ],
-      "signature": "Do zobaczenia w autokarze,<br>Sylwia",
+      "signature": "Do zobaczenia na szlaku,<br>Sylwia",
       "quote": "",
       "quote_author": "",
       "quote_hint": "Miejsce na jedno prawdziwe zdanie od uczestniczki lub uczestnika, za zgodą. Bez zgody ta sekcja znika.",
       "gallery_title": "Zdjęcia z wyjazdu",
       "gallery": [],
-      "gallery_hint": "Tu pojawi się 8–12 zdjęć od Sylwii. Twarze uczestników publikujemy tylko za ich zgodą.",
+      "gallery_hint": "Tu pojawią się zdjęcia z wyjazdu, także te z naszego Facebooka. Twarze uczestników publikujemy tylko za ich zgodą.",
       "video_label": "Film zewnętrzny",
       "video_disclaimer": "To nie jest materiał biura Patent na Podróż.",
       "video_play": "Odtwórz film",
@@ -1061,7 +1064,7 @@
       "video_privacy": "Film wczyta się z serwisu YouTube dopiero po kliknięciu.",
       "videos_footer": "Filmy osadzone na tej stronie należą do ich autorów i są odtwarzane z serwisu YouTube. Nie są materiałami biura Patent na Podróż.",
       "cta_title": "Chcesz pojechać z nami następnym razem?",
-      "cta_text": "Na wyjazdy otwarte zapisują się osoby indywidualne i pary. Zapytanie nic nie kosztuje.",
+      "cta_text": "Przed nami jeszcze wiele pięknych miejsc. Na wyjazdy otwarte zapisują się osoby indywidualne i pary. Zapytanie nic nie kosztuje.",
       "faq_title": "Najczęstsze pytania o wycieczkę do Łodzi",
       "faq": [
         {
