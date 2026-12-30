@@ -127,3 +127,20 @@ document.querySelectorAll('.newsletter-form').forEach(function (nf) {
     btn.disabled = false;
   });
 });
+
+// Relacje z wyjazdów: film z YouTube wczytuje się dopiero po kliknięciu (bez cookies przed kliknięciem).
+document.querySelectorAll('.report-player[data-yt]').forEach(function (box) {
+  var btn = box.querySelector('.report-play');
+  if (!btn) return;
+  btn.addEventListener('click', function () {
+    var f = document.createElement('iframe');
+    f.src = 'https://www.youtube-nocookie.com/embed/' + encodeURIComponent(box.dataset.yt) + '?autoplay=1&rel=0';
+    f.title = btn.getAttribute('aria-label') || 'YouTube';
+    f.allow = 'accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share';
+    f.referrerPolicy = 'strict-origin-when-cross-origin';
+    f.allowFullscreen = true;
+    box.innerHTML = '';
+    box.appendChild(f);
+    track('video_play', { video_id: box.dataset.yt });
+  });
+});

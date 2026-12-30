@@ -390,6 +390,89 @@ for (const cs of (plData.case_pages||[])) {
     [breadcrumbLd([{name:'Strona główna',url:`${BASE}/`},{name:'Zrealizowane wyjazdy',url:`${BASE}/#zrealizowane`},{name:cs.h1,url:`${BASE}/zrealizowane/${cs.slug}/`}])], '0.5');
 }
 
+// --- Relacje z wyjazdów /zrealizowane/[slug]/ (głosem organizatorki, z filmami zewnętrznymi) ---
+// Relacja z "draft": true powstaje tylko w buildzie podglądowym (PREVIEW=1). Produkcja jej nie buduje.
+// Pola "ask", "*_hint" i elementy "draft_only" to pytania robocze: widać je wyłącznie w szkicu.
+const PREVIEW = process.env.PREVIEW === '1';
+for (const r of (plData.trip_reports||[])) {
+  if (r.draft && !PREVIEW) continue;
+  const D = !!r.draft;
+  const url = `${BASE}/zrealizowane/${r.slug}/`;
+  const ask = t => (D && t) ? ` <mark class="report-ask">Do potwierdzenia: ${t}</mark>` : '';
+  const photo = (src, hint, alt) => src
+    ? `<picture><source srcset="${src.replace(/\.jpg$/,'.webp')}" type="image/webp"><img class="report-photo" src="${src}" alt="${esc(alt)}" loading="lazy"></picture>`
+    : (D ? `<div class="report-photo-missing">Tu będzie zdjęcie: ${hint||''}</div>` : '');
+  const video = v => (!v || (v.draft_only && !D)) ? '' : `
+      <figure class="report-video">
+        <div class="report-player" data-yt="${v.id}">
+          <button type="button" class="report-play" aria-label="${r.video_play}: ${esc(v.title)}"><span class="report-play-icon" aria-hidden="true"></span><span class="report-play-title">${v.title}</span><span class="report-play-note">${r.video_privacy}</span></button>
+          <span class="report-len">${v.length}</span>
+        </div>
+        <figcaption><span class="report-ext">${r.video_label}</span> Autor: <strong>${v.author}</strong> w serwisie YouTube. ${r.video_disclaimer} ${v.why} <a href="https://www.youtube.com/watch?v=${v.id}" target="_blank" rel="noopener nofollow">${r.video_open} →</a></figcaption>
+      </figure>`;
+  const days = r.days.map(d => `
+    <section class="report-day">
+      <h2><span>${d.label}</span>${d.title}</h2>
+      <ol class="report-stops">${d.stops.map(s => `
+        <li class="report-stop">
+          <div class="report-time">${s.time}</div>
+          <h3>${s.title}</h3>
+          <p>${s.text}${ask(s.ask)}</p>
+          ${('photo' in s) ? photo(s.photo, s.photo_hint, s.title) : ''}
+          ${video(s.video)}
+        </li>`).join('')}
+      </ol>
+    </section>`).join('');
+  const summary = r.summary.filter(i => D || !i.draft_only).map(i => `<li>${i.text}${ask(i.ask)}</li>`).join('');
+  const quote = r.quote
+    ? `<blockquote class="report-quote">${r.quote}<cite>${r.quote_author}</cite></blockquote>`
+    : (D ? `<blockquote class="report-quote"><mark class="report-ask">${r.quote_hint}</mark></blockquote>` : '');
+  const gallery = (r.gallery||[]).length
+    ? `<h2>${r.gallery_title}</h2><div class="report-gallery">${r.gallery.map(g => photo(g.src, '', g.alt)).join('')}</div>`
+    : (D ? `<h2>${r.gallery_title}</h2><div class="report-gallery">${[1,2,3,4,5,6].map(n => `<div class="report-photo-missing">Zdjęcie ${n}</div>`).join('')}</div><p><mark class="report-ask">${r.gallery_hint}</mark></p>` : '');
+  const next = (plData.current_offers?.trips||[]).map(t => `
+      <a class="report-next" href="/wyjazdy/${t.slug}/">
+        <picture><source srcset="${t.image.replace(/\.jpg$/i,'.webp')}" type="image/webp"><img src="${t.image}" alt="${t.name}" loading="lazy"></picture>
+        <span><strong>${t.name}</strong><br>${t.start_date.split('-').reverse().join('.')} · ${t.duration} · ${t.target}<br><em>Zobacz program i szczegóły →</em></span>
+      </a>`).join('');
+  const faq = `<h2>${r.faq_title}</h2><div class="faq-list">${r.faq.map(f => `<details class="faq-item"><summary>${f.q}</summary><p>${f.a}</p></details>`).join('')}</div>`;
+  const banner = D ? `<div class="report-draft-banner"><strong>Wersja robocza do akceptacji.</strong> Tej strony nie ma na patentnapodroz.pl i nie widzą jej wyszukiwarki. Żółte pola to pytania do Sylwii. Znikną przed publikacją razem z miejscami na zdjęcia.</div>` : '';
+  const body = `
+<main class="legal-page report-page"><div class="container">
+  ${banner}
+  <nav class="legal-back"><a href="/">Strona główna</a> › <a href="/#zrealizowane">Zrealizowane</a> › ${r.h1.split(':')[0]}</nav>
+  <h1>${r.h1}</h1>
+  <div class="report-pills"><span class="offer-tag" style="position:static">${r.target}</span>${r.pills.map(p => `<span>${p}</span>`).join('')}</div>
+  <div class="report-by"><span class="report-ava" aria-hidden="true">${r.author_initials}</span><span>Pisze <strong>${r.author}</strong>, ${r.author_role}</span></div>
+  <div class="legal-content">
+    <p class="report-lead">${r.lead}${ask(r.lead_ask)}</p>
+    ${photo(r.hero_photo, r.hero_photo_hint, r.h1)}
+    <aside class="report-brief"><h2>${r.brief_title}</h2><ul>${r.brief.map(b => `<li>${b}</li>`).join('')}</ul></aside>
+    ${days}
+    <section class="report-summary"><h2>${r.summary_title}</h2><ol>${summary}</ol><p class="report-sig">${r.signature}</p></section>
+    ${quote}
+    ${gallery}
+    <section class="report-cta"><h2>${r.cta_title}</h2><p>${r.cta_text}</p>${next}
+      <p><a href="/kontakt/" class="btn btn-accent btn-lg">Zapytaj o wyjazd</a> <a href="tel:+48501034351" class="btn btn-outline btn-lg">Zadzwoń: 501 034 351</a></p>
+    </section>
+    ${faq}
+    <p class="report-videos-footer">${r.videos_footer}</p>
+  </div>
+  ${newsletterHtml()}
+</div></main>`;
+  const articleLd = {
+    "@context":"https://schema.org","@type":"BlogPosting",
+    "headline": r.h1, "description": r.meta_description, "url": url, "inLanguage":"pl",
+    "author": { "@type":"Person","name": r.author },
+    "publisher": { "@type":"TravelAgency","name":"Patent na Podróż","url":`${BASE}/` },
+    "about": { "@type":"TouristTrip","name": r.h1, "startDate": r.start_date, "endDate": r.end_date, "touristType": r.target }
+  };
+  if (r.published) articleLd.datePublished = r.published;
+  writeSubpage(`zrealizowane/${r.slug}`, r.meta_title, r.meta_description, body,
+    [articleLd, faqLd(r.faq), breadcrumbLd([{name:'Strona główna',url:`${BASE}/`},{name:'Zrealizowane wyjazdy',url:`${BASE}/#zrealizowane`},{name:r.h1,url:url}])], '0.7');
+  if (D) extraSitemapUrls.pop();
+}
+
 // --- Trip pages /wyjazdy/[slug]/ z TouristTrip JSON-LD ---
 for (const t of (plData.current_offers?.trips||[])) {
   const url = `${BASE}/wyjazdy/${t.slug}/`;
@@ -475,4 +558,21 @@ fs.writeFileSync(path.join(DIST, '_headers'), `/assets/*
 const archivedRules = [...ARCHIVED].map(([slug, to]) => `/wyjazdy/${slug}/ ${to} 301`).join('\n');
 fs.writeFileSync(path.join(DIST, '_redirects'), `/index.html / 301\n/wyjazdy/sekrety-podlasia/ /wyjazdy-kilkudniowe/ 301\n${archivedRules ? archivedRules + '\n' : ''}`);
 console.log('  ✓ favicon.ico + _headers + _redirects (Cloudflare)');
+
+// Build podglądowy (PREVIEW=1): cały serwis poza wyszukiwarkami i bez analityki. Nigdy nie używać na produkcji.
+if (PREVIEW) {
+  const walk = dir => fs.readdirSync(dir, { withFileTypes: true }).forEach(e => {
+    const p = path.join(dir, e.name);
+    if (e.isDirectory()) return walk(p);
+    if (!p.endsWith('.html')) return;
+    let h = fs.readFileSync(p, 'utf-8');
+    h = h.replace('<meta charset="UTF-8">', '<meta charset="UTF-8">\n<meta name="robots" content="noindex, nofollow, noarchive">');
+    h = h.replace(/G-[A-Z0-9]{8,12}/g, '');
+    fs.writeFileSync(p, h);
+  });
+  walk(DIST);
+  fs.writeFileSync(path.join(DIST, 'robots.txt'), 'User-agent: *\nDisallow: /\n');
+  fs.rmSync(path.join(DIST, 'sitemap.xml'), { force: true });
+  console.log('  ✓ PREVIEW: noindex na wszystkich stronach, robots Disallow, bez sitemap i GA');
+}
 console.log('✅ Build complete');

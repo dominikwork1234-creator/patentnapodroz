@@ -873,5 +873,210 @@
       "Molo w Gdyni-Orłowie (sekcja „Gdynia dla młodzieży\") — fot. Andrzej Otrębski, licencja CC BY-SA 4.0, źródło: Wikimedia Commons.",
       "Kajaki nad rzeką (sekcja „Spływ kajakowy Brdą\") — licencja CC0 (domena publiczna), źródło: rawpixel."
     ]
-  }
+  },
+  "trip_reports": [
+    {
+      "slug": "lodz-z-klasa",
+      "draft": true,
+      "target": "Seniorzy",
+      "start_date": "2026-12-10",
+      "end_date": "2026-12-11",
+      "meta_title": "Łódź z klasą – relacja z wycieczki seniorów, 10–11.12.2026 | Patent na Podróż",
+      "meta_description": "Relacja z dwudniowej wycieczki seniorów z Bydgoszczy do Łodzi: Muzeum Kinematografii, Księży Młyn, Pałac Herbsta, Piotrkowska i jarmark w Manufakturze.",
+      "h1": "Łódź z klasą: relacja z wycieczki seniorów, 10–11 grudnia 2026",
+      "pills": [
+        "2 dni",
+        "Autokarem z Bydgoszczy",
+        "Wyjazd zrealizowany"
+      ],
+      "author": "Sylwia Kaniewska",
+      "author_role": "organizatorka wyjazdu",
+      "author_initials": "SK",
+      "lead": "W czwartek 10 grudnia o 8:00 ruszyliśmy autokarem spod Biblioteki UKW w Bydgoszczy. Następnego dnia wieczorem wróciliśmy z Łodzi z głowami pełnymi opowieści o fabrykantach, o polskim filmie i o jednej bardzo długiej ulicy. Poniżej opisuję po kolei, co zobaczyliśmy.",
+      "lead_ask": "Ile osób pojechało? Czy wszystko odbyło się zgodnie z programem?",
+      "hero_photo": "",
+      "hero_photo_hint": "Zdjęcie grupowe z wyjazdu, np. cała grupa przed Pałacem Herbsta albo na Piotrkowskiej",
+      "brief_title": "Wyjazd w skrócie",
+      "brief": [
+        "<strong>Termin:</strong> 10–11 grudnia 2026, dwa dni, jeden nocleg ze śniadaniem.",
+        "<strong>Skąd:</strong> Bydgoszcz, parking Biblioteki UKW. Przejazd autokarem.",
+        "<strong>Co zobaczyliśmy:</strong> Muzeum Kinematografii, Księży Młyn, Pałac Herbsta, ulicę Piotrkowską, Manufakturę z Jarmarkiem Bożonarodzeniowym.",
+        "<strong>Kultura:</strong> balet „Dziadek do orzechów i opowieść wigilijna”.",
+        "<strong>Opieka:</strong> pilot przez cały wyjazd i przewodnik po Łodzi."
+      ],
+      "days": [
+        {
+          "label": "Dzień 1 · czwartek",
+          "title": "Fabrykanci, film i pałac",
+          "stops": [
+            {
+              "time": "8:00",
+              "title": "Wyjazd z Bydgoszczy",
+              "text": "Zbiórka na parkingu Biblioteki UKW, bagaże do luku i w drogę. Do Łodzi dojechaliśmy przed jedenastą.",
+              "ask": "Czy był postój po drodze? Gdzie?"
+            },
+            {
+              "time": "11:00–13:00",
+              "title": "Łódź zza szyby autokaru, z przewodnikiem",
+              "text": "Zaczęliśmy spokojnie. Przewodnik wsiadł do naszego autokaru i przez dwie godziny pokazywał nam miasto bez wysiadania na mróz: dawne fabryki, pałace i kamienice, które zbudowały „ziemię obiecaną”.",
+              "ask": "Jak miał na imię przewodnik? Czy można to podać? Co grupa zapamiętała z trasy?",
+              "video": {
+                "id": "X2PCfFr7Yjs",
+                "title": "ŁÓDŹ – a miało być tak brzydko… Atrakcje, krótka historia i ciekawostki",
+                "author": "kanał „Poznaje Kraje”",
+                "length": "29:50",
+                "why": "Pokazujemy go, bo dobrze przedstawia miasto, które oglądaliśmy z przewodnikiem."
+              }
+            },
+            {
+              "time": "13:00–14:00",
+              "title": "Muzeum Kinematografii",
+              "text": "Muzeum mieści się w dawnym pałacu Karola Scheiblera, największego łódzkiego fabrykanta. Zwiedzaliśmy z przewodnikiem muzealnym. Dla wielu z nas to był powrót do filmów i bajek, na których wychowaliśmy siebie i swoje dzieci.",
+              "ask": "Co najbardziej się podobało w muzeum?",
+              "video": {
+                "id": "-rfNQIOv234",
+                "title": "Pałac pełen bajek",
+                "author": "Muzeum Kinematografii w Łodzi, oficjalny kanał",
+                "length": "1:32",
+                "why": "Krótka wizytówka muzeum, które zwiedzaliśmy."
+              }
+            },
+            {
+              "time": "14:00–16:00",
+              "title": "Obiad i spacer po Księżym Młynie",
+              "text": "Po obiedzie przeszliśmy się po Księżym Młynie. To dawne osiedle robotnicze przy fabryce Scheiblera: czerwona cegła, równe rzędy domów, brukowane uliczki.",
+              "ask": "Gdzie był obiad i co podano? Czy można podać nazwę miejsca?",
+              "photo": "",
+              "photo_hint": "Grupa na Księżym Młynie",
+              "video": {
+                "id": "ufgrXoJvZ-E",
+                "title": "KSIĘŻY MŁYN: jak rewitalizować Łódź?",
+                "author": "Radosław Gajda i Natalia Szcześniak, kanał „GOOD IDEA”",
+                "length": "26:26",
+                "why": "Polecamy tym, którzy chcą wiedzieć więcej o historii tego miejsca."
+              }
+            },
+            {
+              "time": "16:00–17:30",
+              "title": "Pałac Herbsta",
+              "text": "Kilka kroków dalej stoi willa rodziny Herbstów, dziś oddział Muzeum Sztuki w Łodzi. Wnętrza pokazują, jak mieszkała rodzina fabrykancka pod koniec XIX wieku.",
+              "ask": "Jak wyglądał pałac w grudniu? Były świąteczne dekoracje?",
+              "video": {
+                "id": "u7qrF_TVSwU",
+                "title": "Muzeum Pałac Herbsta – Sztuka dawna w nowym wymiarze",
+                "author": "Muzeum Sztuki w Łodzi, oficjalny kanał",
+                "length": "3:02",
+                "why": "Wnętrza pałacu, które oglądaliśmy."
+              }
+            },
+            {
+              "time": "Wieczór",
+              "title": "Hotel i czas dla siebie",
+              "text": "Po zakwaterowaniu każdy wybrał swoje tempo. Jedni odpoczywali, inni poszli na wieczorny spacer po Piotrkowskiej. Rozświetlona tysiącami światełek zachwyciła nas szczególnie.",
+              "ask": "Jak nazywał się hotel? Czy można to podać? Jak minął wieczór?"
+            }
+          ]
+        },
+        {
+          "label": "Dzień 2 · piątek",
+          "title": "Piotrkowska, balet i jarmark",
+          "stops": [
+            {
+              "time": "Rano · dla chętnych",
+              "title": "Spacer po ulicy Piotrkowskiej",
+              "text": "Drugi dzień zaczęliśmy od krótkiego spaceru po Piotrkowskiej dla chętnych. Było mroźno, ale ulica miała swój urok. Ma ponad cztery kilometry, więc przeszliśmy tylko jej część.",
+              "ask": "O której był spacer i który odcinek Piotrkowskiej przeszliście? Co oznaczała „trasa W-Z” w programie?",
+              "photo": "",
+              "photo_hint": "Piotrkowska w grudniu",
+              "video": {
+                "id": "SVYAohvVu_k",
+                "title": "Piotrkowska. 200 lat ulicy",
+                "author": "kanał „Miastograf”",
+                "length": "49:28",
+                "why": "Dokument o historii ulicy, po której spacerowaliśmy."
+              }
+            },
+            {
+              "time": "Przedpołudnie",
+              "title": "Balet „Dziadek do orzechów i opowieść wigilijna”",
+              "text": "Prawdziwą ucztą dla duszy był spektakl baletowy „Dziadek do orzechów i opowieść wigilijna”. Było pięknie, magicznie i niezwykle wzruszająco. Taniec, muzyka i świąteczna atmosfera poruszyły nasze serca.",
+              "ask": "Który to był teatr i o której zaczął się spektakl? Czy poszła cała grupa, czy tylko chętni? Film poniżej zostaje tylko, jeśli to był Teatr Wielki.",
+              "video": {
+                "id": "iUVfHR6D30I",
+                "title": "„Dziadek do orzechów. Opowieść wigilijna” – Piotr Czajkowski / Youri Vámos",
+                "author": "Teatr Wielki w Łodzi, oficjalny kanał",
+                "length": "0:38",
+                "why": "Zwiastun spektaklu.",
+                "draft_only": true
+              }
+            },
+            {
+              "time": "Po spektaklu",
+              "title": "Jarmark Bożonarodzeniowy w Manufakturze",
+              "text": "Manufaktura to dawna fabryka Izraela Poznańskiego. W grudniu na jej rynku stoi jarmark bożonarodzeniowy. Odwiedziliśmy go po spektaklu, żeby jeszcze nacieszyć się świątecznym klimatem.",
+              "ask": "Ile czasu mieliście na jarmarku? Co grupa kupowała? Co smakowało?",
+              "video": {
+                "id": "0nZWS3tdaFU",
+                "title": "ALE ZAKRĘCONY JARMARK! Manufaktura Łódź – trzeba spojrzeć w górę!",
+                "author": "kanał „OdpoczywaMy”",
+                "length": "38:37",
+                "why": "Film pokazuje jarmark z grudnia 2026, ten sam, który odwiedziliśmy."
+              }
+            },
+            {
+              "time": "Popołudnie",
+              "title": "Powrót do Bydgoszczy",
+              "text": "Pełni pięknych wrażeń i dobrych wspomnień szczęśliwie wróciliśmy do domów.",
+              "ask": "O której wyjechaliście z Łodzi i o której byliście w Bydgoszczy? W programie było 15:00 i około 18:00."
+            }
+          ]
+        }
+      ],
+      "summary_title": "Moje podsumowanie",
+      "summary": [
+        {
+          "text": "<strong>Dwa dni wystarczą.</strong> Łódź dobrze zwiedza się bez pośpiechu: jeden dzień na fabrykantów i muzea, drugi na Piotrkowską, balet i jarmark."
+        },
+        {
+          "text": "<strong>Grudzień to dobry termin.</strong> Muzea są w cieple, a jarmark i iluminacje dodają miastu uroku.",
+          "ask": "Zgadzasz się?"
+        },
+        {
+          "text": "<strong>Co poprawimy następnym razem.</strong>",
+          "ask": "Jedna szczera rzecz, np. więcej czasu w muzeum.",
+          "draft_only": true
+        }
+      ],
+      "signature": "Do zobaczenia w autokarze,<br>Sylwia",
+      "quote": "",
+      "quote_author": "",
+      "quote_hint": "Miejsce na jedno prawdziwe zdanie od uczestniczki lub uczestnika, za zgodą. Bez zgody ta sekcja znika.",
+      "gallery_title": "Zdjęcia z wyjazdu",
+      "gallery": [],
+      "gallery_hint": "Tu pojawi się 8–12 zdjęć od Sylwii. Twarze uczestników publikujemy tylko za ich zgodą.",
+      "video_label": "Film zewnętrzny",
+      "video_disclaimer": "To nie jest materiał biura Patent na Podróż.",
+      "video_play": "Odtwórz film",
+      "video_open": "Otwórz w YouTube",
+      "video_privacy": "Film wczyta się z serwisu YouTube dopiero po kliknięciu.",
+      "videos_footer": "Filmy osadzone na tej stronie należą do ich autorów i są odtwarzane z serwisu YouTube. Nie są materiałami biura Patent na Podróż.",
+      "cta_title": "Chcesz pojechać z nami następnym razem?",
+      "cta_text": "Na wyjazdy otwarte zapisują się osoby indywidualne i pary. Zapytanie nic nie kosztuje.",
+      "faq_title": "Najczęstsze pytania o wycieczkę do Łodzi",
+      "faq": [
+        {
+          "q": "Ile trwa wycieczka do Łodzi z Bydgoszczy?",
+          "a": "Nasz wyjazd trwał dwa dni z jednym noclegiem. Wyjazd o 8:00 pierwszego dnia, powrót drugiego dnia po południu."
+        },
+        {
+          "q": "Co warto zobaczyć w Łodzi w dwa dni?",
+          "a": "My zobaczyliśmy Muzeum Kinematografii, Księży Młyn, Pałac Herbsta, ulicę Piotrkowską i Manufakturę. W grudniu dochodzi Jarmark Bożonarodzeniowy, a my byliśmy też na balecie „Dziadek do orzechów i opowieść wigilijna”."
+        },
+        {
+          "q": "Czy na taki wyjazd można zapisać się samemu?",
+          "a": "Tak. Na wyjazdy otwarte zapisują się osoby indywidualne i pary."
+        }
+      ]
+    }
+  ]
 }
